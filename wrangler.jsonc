@@ -5,7 +5,7 @@
 // wrangler 更严，官方 41 个按钮模板全部是 json/jsonc。格式必须保持「严格 JSON」，
 // 不要写尾逗号（wrangler 容忍，按钮解析器不容忍）。
 {
-  "name": "edge-blog",
+  "name": "eb",
   "compatibility_date": "2026-11-10",
   "compatibility_flags": ["nodejs_compat"],
 
