@@ -77,8 +77,8 @@ async function deriveBits(
 
 /**
  * Iteration count used for *new* hashes (OWASP 2023 guidance for PBKDF2-SHA256
- * is 600k; 210k keeps the Worker CPU budget sane while still being ~2x the old
- * value). Existing hashes keep working and are upgraded on the next login.
+ * is 600k, but 210k+ exceeds the Workers free-plan CPU budget, so new hashes use
+ * 100k. Existing hashes keep working and are upgraded on the next login.
  */
 export const PBKDF2_ITERATIONS = 100_000;
 
